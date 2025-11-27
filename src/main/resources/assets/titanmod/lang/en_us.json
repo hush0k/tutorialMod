@@ -1,0 +1,13 @@
+{
+  "item.titanmod.titan_item": "Titan Item",
+  "item.titanmod.raw_titan_item": "Raw Titan Item",
+  "item.titanmod.brick": "Brick",
+  "block.titanmod.titanium_block": "Titanium",
+  "block.titanmod.raw_titanium_block": "Raw Titanium",
+  "block.titanmod.snow_tnt": "Snow TNT",
+  "block.titanmod.magic_house": "Magic House",
+
+
+  "creativetab.titanmod.titan_items": "Titan Items",
+  "creativetab.titanmod.titan_blocks": "Titan Blocks"
+}

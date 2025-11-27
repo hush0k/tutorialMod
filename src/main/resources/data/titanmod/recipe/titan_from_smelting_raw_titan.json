@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:smelting",
+  "category": "misc",
+  "cookingtime": 200,
+  "experience": 0.25,
+  "group": "titan_item",
+  "ingredient": {
+    "item": "titanmod:raw_titan_item"
+  },
+  "result": {
+    "id": "titanmod:titan_item"
+  }
+}
